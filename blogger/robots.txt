@@ -1,0 +1,13 @@
+# Blogger → Settings → Crawlers and indexing → Custom robots.txt (paste everything below this line)
+User-agent: *
+Allow: /
+Disallow: /search
+Disallow: /feeds/
+Disallow: /*?showComment=
+
+User-agent: Bytespider
+Disallow: /
+
+Sitemap: https://www.thebukitbesi.com/sitemap.xml
+Sitemap: https://www.thebukitbesi.com/sitemap-pages.xml
+Sitemap: https://tool.thebukitbesi.com/sitemap.xml

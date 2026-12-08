@@ -25,17 +25,18 @@ test("safe SEO migration removes known invalid patterns", async () => {
   const xml = await readFile(productionPath, "utf8");
 
   assert.doesNotMatch(xml, /history\.replaceState/);
-  assert.doesNotMatch(xml, /serviceWorker/);
+  // A disabled config key (TBB_PWA.serviceWorker = "") is fine; registering a worker is not.
+  assert.doesNotMatch(xml, /navigator\.serviceWorker|serviceWorker\.register/);
   assert.doesNotMatch(xml, /hreflang='en'/);
   assert.doesNotMatch(xml, /rel='manifest'/);
-  assert.equal(
-    (xml.match(/@type&quot;:\s*&quot;NewsArticle/g) ?? []).length,
-    1,
-  );
-  assert.equal(
-    (xml.match(/@type&quot;:\s*&quot;BlogPosting/g) ?? []).length,
-    1,
-  );
+  // One article entity per post: either a single type chosen by the "News" label, or one NewsArticle and one
+  // BlogPosting block selected by view.
+  const conditional = (xml.match(/>NewsArticle<b:else\/>BlogPosting</g) ?? []).length;
+  if (conditional) assert.equal(conditional, 1);
+  else {
+    assert.equal((xml.match(/@type&quot;:\s*&quot;NewsArticle/g) ?? []).length, 1);
+    assert.equal((xml.match(/@type&quot;:\s*&quot;BlogPosting/g) ?? []).length, 1);
+  }
 });
 
 test("imported baseline stays available for rollback", async () => {
