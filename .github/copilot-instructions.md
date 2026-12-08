@@ -4,7 +4,7 @@ This repository contains a production Blogger XML theme and a Sites visual
 reference for The Bukit Besi.
 
 - Read `AGENTS.md` before proposing changes.
-- Treat `blogger/production/thebukitbesi.xml` as the production candidate.
+- The production theme lives in `bukitbesi/xml` (`asset/tbb.xml`). `blogger/archive/` here is a read-only snapshot: never install or edit it.
 - Never edit `blogger/backups/original-2026-07-23.xml`.
 - Preserve Blogger XML namespaces, expressions, widgets and Layout editor
   behavior.

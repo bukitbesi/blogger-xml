@@ -2,7 +2,7 @@ import { readFile } from "node:fs/promises";
 import { XMLParser, XMLValidator } from "fast-xml-parser";
 
 const candidate =
-  process.argv[2] ?? "blogger/production/thebukitbesi.xml";
+  process.argv[2] ?? "blogger/archive/thebukitbesi-2026-12-08.xml";
 const xml = await readFile(candidate, "utf8");
 
 const validation = XMLValidator.validate(xml, {

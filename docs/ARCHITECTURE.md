@@ -4,7 +4,7 @@
 
 1. `app/` is the lightweight Sites reference used to review visual hierarchy,
    responsive behavior and accessibility.
-2. `blogger/production/thebukitbesi.xml` is the installable Blogger theme.
+2. The installable Blogger theme is `asset/tbb.xml` in `bukitbesi/xml`; `blogger/archive/` holds a read-only snapshot.
 
 The Sites deployment does not replace Blogger, own the production domain or
 publish blog content. The design system is implemented in Blogger only through
@@ -15,7 +15,7 @@ reviewed XML changes.
 | Path | Purpose |
 | --- | --- |
 | `blogger/backups/` | Immutable imported baselines |
-| `blogger/production/` | Current restore candidate |
+| `blogger/archive/` | Archived snapshot (install from `bukitbesi/xml`) |
 | `app/` | Sites visual reference |
 | `scripts/` | Deterministic validation and audit |
 | `reports/` | Generated audit evidence |

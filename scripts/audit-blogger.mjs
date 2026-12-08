@@ -1,7 +1,7 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 
 const candidate =
-  process.argv[2] ?? "blogger/production/thebukitbesi.xml";
+  process.argv[2] ?? "blogger/archive/thebukitbesi-2026-12-08.xml";
 const reportPath = process.argv[3] ?? "reports/theme-audit.md";
 const xml = await readFile(candidate, "utf8");
 
