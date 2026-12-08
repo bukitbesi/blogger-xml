@@ -45,7 +45,7 @@ dashboard or widget storage.
 
 ## Externalized CSS and JS
 
-`blogger/production/thebukitbesi.xml` only inlines the CSS Blogger must
+`asset/tbb.xml` in `bukitbesi/xml` only inlines the CSS Blogger must
 compile itself: the `<Variable>` Customize-Options declarations, the
 `:root`/`.is-dark`/`html.rtl` custom-property blocks, and the site JS
 bootstrap objects (`pbt`, `options`, `noThumbnail`, `disqus_*`) that are

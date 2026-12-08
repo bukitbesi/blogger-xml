@@ -1,6 +1,6 @@
 # Blogger theme audit
 
-Generated from `blogger/production/thebukitbesi.xml`.
+Generated from `blogger/archive/thebukitbesi-2026-12-08.xml`.
 
 ## Snapshot
 

@@ -9,7 +9,8 @@ AdSense policy safety.
 
 ## Sources of truth
 
-- Production candidate: `blogger/production/thebukitbesi.xml`
+- Production theme: `asset/tbb.xml` in `bukitbesi/xml` (master; edit and install only there).
+- Archived snapshot: `blogger/archive/thebukitbesi-2026-12-08.xml` (do not install, do not edit).
 - Immutable imported baseline: `blogger/backups/original-2026-07-23.xml`
 - Visual reference: `app/`
 - Audit output: `reports/theme-audit.md`

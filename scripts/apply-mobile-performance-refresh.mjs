@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 
-const file = 'blogger/production/thebukitbesi.xml';
+const file = 'blogger/archive/thebukitbesi-2026-12-08.xml';
 let xml = fs.readFileSync(file, 'utf8');
 const original = xml;
 

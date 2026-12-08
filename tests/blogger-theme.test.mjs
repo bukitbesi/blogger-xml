@@ -3,7 +3,7 @@ import { readFile } from "node:fs/promises";
 import test from "node:test";
 
 const productionPath = new URL(
-  "../blogger/production/thebukitbesi.xml",
+  "../blogger/archive/thebukitbesi-2026-12-08.xml",
   import.meta.url,
 );
 const backupPath = new URL(

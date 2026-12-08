@@ -2,7 +2,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import { resolve, sep } from "node:path";
 
 const candidate =
-  process.argv[2] ?? "blogger/production/thebukitbesi.xml";
+  process.argv[2] ?? "blogger/archive/thebukitbesi-2026-12-08.xml";
 const candidatePath = resolve(candidate);
 const backupRoot = resolve("blogger/backups");
 

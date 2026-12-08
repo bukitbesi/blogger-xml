@@ -14,7 +14,7 @@ Production engineering repository for the
 
 ## Important files
 
-- `blogger/production/thebukitbesi.xml` — current restore candidate
+- `blogger/archive/thebukitbesi-2026-12-08.xml` — archived snapshot. **Archived 8 Dec 2026.** The live theme's master copy is `asset/tbb.xml` in [`bukitbesi/xml`](https://github.com/bukitbesi/xml); install only from there. `blogger/archive/thebukitbesi-2026-12-08.xml` is a read-only snapshot of the live theme on that date, kept for history and for the checks in this repo.
 - `blogger/backups/original-2026-07-23.xml` — immutable imported baseline
 - `app/` — Sites visual reference
 - `AGENTS.md` — mandatory engineering rules

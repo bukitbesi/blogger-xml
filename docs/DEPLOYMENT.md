@@ -7,7 +7,7 @@ thebukitbesi.com.
 
 ## Blogger candidate
 
-1. Download the approved XML from `blogger/production/`.
+1. Download `asset/tbb.xml` from `bukitbesi/xml` (this repo's copy is archived).
 2. Export the current production theme and blog content from Blogger.
 3. Restore the candidate to a dedicated test blog.
 4. Test homepage, post, page, label, search, archive, comments, widgets, ads and
